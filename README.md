@@ -1,21 +1,23 @@
 # Theo — Technical Writer & Documentation Specialist
 
-> Clear documentation for people who need to understand, use, or build something.
+> **I turn complex software, workflows, and technical information into documentation people can actually use.**
 
-I'm **Theo**, a technical writer focused on turning complex software workflows into documentation that is clear, structured, practical, and easy to follow.
+I'm **Theo**, an emerging technical writer focused on creating clear, structured, practical documentation for software products and everyday users.
 
-My portfolio demonstrates hands-on work in **user guides, knowledge bases, product documentation, information architecture, and technical content design**.
+This portfolio contains hands-on work in **user guides, knowledge bases, product documentation, technical specifications, information architecture, and documentation formatting**.
 
 ---
 
-## What I Do
+## What I Can Help With
 
-- **User Documentation** — step-by-step guides that help users complete tasks confidently
-- **Knowledge Bases** — structured documentation systems for products and support teams
-- **Product Documentation** — feature explanations, workflows, and practical reference content
-- **Information Architecture** — organizing documentation so users can find answers quickly
-- **Technical Editing** — improving clarity, consistency, structure, and readability
-- **Documentation Formatting** — turning raw information into clean, professional documents
+| Service | What I deliver |
+|---|---|
+| **User Guides** | Clear, step-by-step instructions for software and products |
+| **Knowledge Bases** | Organized help content that makes answers easy to find |
+| **Product Documentation** | Feature, workflow, and task documentation |
+| **SOPs & Procedures** | Repeatable processes written clearly and consistently |
+| **Technical Editing** | Improved clarity, structure, consistency, and readability |
+| **Documentation Formatting** | Professional Word, Markdown, and structured documentation |
 
 ### My writing principles
 
@@ -25,72 +27,60 @@ My portfolio demonstrates hands-on work in **user guides, knowledge bases, produ
 
 ## Featured Work
 
-### 1. WhatsApp Desktop Knowledge Base
+### 📚 WhatsApp Desktop Knowledge Base
 
-A task-based documentation project covering common WhatsApp Desktop workflows, including messaging, calls, group calls, media sharing, status, contacts, groups, privacy, security, and troubleshooting.
+A task-based knowledge base covering common WhatsApp Desktop workflows, including setup, messaging, calls, group calls, media sharing, status, contacts, groups, privacy, security, and troubleshooting.
 
-**What it demonstrates:**
-- Information architecture
-- Task-based documentation
-- Step-by-step procedures
-- Screenshot-oriented guidance
-- User-focused language
-- Documentation navigation
+**Demonstrates:** information architecture, task-based writing, procedural documentation, documentation navigation, screenshot-oriented guidance, and user-focused communication.
 
-**[View the knowledge base →](https://github.com/Theo1555/whatsapp-desktop-knowledge-base)**
+→ **[View the project](https://github.com/Theo1555/whatsapp-desktop-knowledge-base)** · **[Read the case study](case-studies/whatsapp-desktop/)**
 
 ---
 
-### 2. Minimalist Habit Tracker Documentation
+### 📝 Minimalist Habit Tracker
 
-A product documentation and specification project for a privacy-first, local-first habit-tracking application. The project documents the product concept, user workflows, technical considerations, planned architecture, and roadmap.
+A product documentation and technical specification project for a concept habit-tracking application built around simplicity, local-first storage, privacy, and a low-friction workflow.
 
-**What it demonstrates:**
-- Product documentation
-- Technical specifications
-- User workflow documentation
-- Feature documentation
-- Technical constraints and considerations
-- Product roadmap writing
+**Demonstrates:** product documentation, technical specifications, feature documentation, user workflows, technical constraints, and roadmap writing.
 
-**[View the project →](https://github.com/Theo1555/Minimalist-Habit-tracker)**
+→ **[View the project](https://github.com/Theo1555/Minimalist-Habit-tracker)** · **[Read the case study](case-studies/minimalist-habit-tracker/)**
 
 ---
 
-### 3. Spotify User Guide
+### 📖 Spotify User Guide
 
-A professionally structured user guide designed to help users navigate common Spotify workflows and features through practical, easy-to-follow instructions.
+A practical user-guide project focused on clear explanations, step-by-step procedures, document structure, and professional formatting.
 
-**What it demonstrates:**
-- User-guide writing
-- Procedural documentation
-- Document formatting
-- Content organization
-- Audience-focused explanations
+**Demonstrates:** user-guide writing, procedural documentation, content organization, editing, formatting, and audience-focused communication.
 
-**[View/download the guide →](https://github.com/Theo1555/portfolio/blob/main/Spotify%20User%20Guide.docx)**
+→ **[View the document](Spotify%20User%20Guide.docx)** · **[Read the case study](case-studies/spotify-user-guide/)**
 
 ---
 
-## Documentation Samples
+## Portfolio at a Glance
 
-| Project | Format | Focus |
+| Project | Documentation type | Primary skills |
 |---|---|---|
-| WhatsApp Desktop Knowledge Base | Markdown / GitHub | Product & task documentation |
-| Minimalist Habit Tracker | Markdown | Product & technical documentation |
-| Spotify User Guide | DOCX | User guide & document formatting |
+| WhatsApp Desktop Knowledge Base | Knowledge base | Information architecture, task-based writing |
+| Minimalist Habit Tracker | Product & technical documentation | Specifications, workflows, roadmap documentation |
+| Spotify User Guide | User guide | Procedures, editing, formatting |
+
+**[Browse all projects →](PROJECTS.md)**
 
 ---
 
-## Tools & Skills
+## Skills & Tools
 
-**Documentation**  
-Technical Writing · User Guides · Knowledge Bases · SOPs · Product Documentation · Technical Editing · Information Architecture
+### Documentation
 
-**Tools**  
+Technical Writing · User Guides · Knowledge Bases · SOPs · Product Documentation · Technical Editing · Information Architecture · Procedural Writing
+
+### Tools
+
 GitHub · Markdown · Microsoft Word · Notion · Canva
 
-**Technical Foundations**  
+### Technical Foundations
+
 HTML · CSS · JavaScript fundamentals · Git/GitHub workflows · Basic software documentation
 
 ---
@@ -105,27 +95,35 @@ Medicine & Surgery
 
 ---
 
+## About My Portfolio
+
+These projects are **independent practice projects created to develop and demonstrate technical-writing skills**. They are not presented as official documentation for the companies or products referenced.
+
+The portfolio is intentionally focused on practical evidence: each project shows how I approach structure, user tasks, clarity, and documentation quality.
+
+---
+
 ## Current Focus
 
-I'm actively building my technical-writing portfolio and looking for opportunities where I can help teams turn **complex products, processes, and technical information into documentation people can actually use**.
+I'm building experience through practical documentation projects and looking for opportunities to contribute to:
 
-I'm particularly interested in:
-
-- Technical writing internships and junior roles
-- Freelance documentation projects
-- SaaS and software documentation
-- Knowledge-base development
-- User guides and help-center content
+- Software and SaaS documentation
+- Knowledge bases and help centers
+- User guides
+- SOPs and internal documentation
 - Documentation cleanup and restructuring
+- Junior technical-writing and freelance projects
 
 ---
 
 ## Let's Work Together
 
-If you need documentation that is **clear, useful, organized, and professional**, I'd be happy to work with you.
+Need someone to turn complicated information into documentation that is **clear, useful, organized, and professional**?
+
+I'd be happy to help.
 
 **GitHub:** [Theo1555](https://github.com/Theo1555)  
-**Portfolio:** [github.com/Theo1555/portfolio](https://github.com/Theo1555/portfolio)
+**Portfolio:** [Theo1555/portfolio](https://github.com/Theo1555/portfolio)
 
 ---
 
